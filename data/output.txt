@@ -1,0 +1,128 @@
+											Portfolio Summary Report
+=================================================================================================================================
+Porfolio      Owner              Manager             Fees            Commissions       Weighted Risk    Return          Total
+MSI534        Eddie, Carroll     Lyons,Olga          $75.00           $315.02          0.3500           $25201.80       $120.00         
+FTW495        Everett, Gibson    Jane,Williamson     $75.00           $22.50           0.1000           $1800.11        $45.00          
+LMN002        Lyons, Olga        Nathan,Barrett      $75.00           $1.27            0.0000           $101.51         $10000.00       
+TSA650        Nathan, Barrett    Rosalie,Cruz        $0.00            $499.69          0.7351           $13325.00       $65000.00       
+UPS778        Rosalie, Cruz      Nichole,Nelson      $0.00            $11.05           -0.2500          $294.74         $6015.00        
+                                 ---------------------------------------------------------------------------------------------------
+                                 Totals              $225.00          $849.53                           $40723.16        $81180.00
+
+Porfolio Details
+================================================================================
+Portfolio MSI534
+-------------------------------------
+Owner:
+Eddie, Carroll
+[lbaxter@hotmail.com]
+89 N. Walnut Ave
+De Pere, WI USA 54115
+Manager: 
+Lyons, Olga
+Beneficiary:
+Rosalie, Cruz
+[fhirsch@mac.com]
+915 W. Thatcher Rd
+Burnsville, MN USA 55337
+
+
+Assets
+Code                 Asset                                    Return Rate          Risk                 Annual Return         Value               
+PTI001               Cornlabs                                 21001.50             0.35                 $25201.80             $120.00              
+                                                              --------------------------------------------------------------------------
+                                                              Totals               0.3500               $25201.80             $120.00              
+
+
+Portfolio FTW495
+-------------------------------------
+Owner:
+Everett, Gibson
+[jpflip@live.com]
+7843 Augusta Ave
+Bismarck, ND USA 58501
+Manager: 
+Jane, Williamson
+Beneficiary:
+Eddie, Carroll
+[lbaxter@hotmail.com]
+89 N. Walnut Ave
+De Pere, WI USA 54115
+
+
+Assets
+Code                 Asset                                    Return Rate          Risk                 Annual Return         Value               
+JGH002               Scopeman                                 4000.25              0.10                 $1800.11              $45.00               
+                                                              --------------------------------------------------------------------------
+                                                              Totals               0.1000               $1800.11              $45.00               
+
+
+Portfolio LMN002
+-------------------------------------
+Owner:
+Lyons, Olga
+[xtang@outlook.com]
+237 South Longbranch Ave
+Middletown, CT USA 6457
+Manager: 
+Nathan, Barrett
+Beneficiary:
+Nichole, Nelson
+[]
+90 Wild Rose St
+Oconomowoc, WI USA 53066
+
+
+Assets
+Code                 Asset                                    Return Rate          Risk                 Annual Return         Value               
+GOO009               Savings Account                          1.02                 0.00                 $101.51               $10000.00            
+                                                              --------------------------------------------------------------------------
+                                                              Totals               0.0000               $101.51               $10000.00            
+
+
+Portfolio TSA650
+-------------------------------------
+Owner:
+Nathan, Barrett
+[doormat@yahoo.com]
+248 Howard Street
+Hinesville, GA USA 31313
+Manager: 
+Rosalie, Cruz
+Beneficiary:
+Lyons, Olga
+[xtang@outlook.com]
+237 South Longbranch Ave
+Middletown, CT USA 6457
+
+
+Assets
+Code                 Asset                                    Return Rate          Risk                 Annual Return         Value               
+LKA006               Microcirct                               20.50                0.74                 $13325.00             $65000.00            
+                                                              --------------------------------------------------------------------------
+                                                              Totals               0.7351               $13325.00             $65000.00            
+
+
+Portfolio UPS778
+-------------------------------------
+Owner:
+Rosalie, Cruz
+[fhirsch@mac.com]
+915 W. Thatcher Rd
+Burnsville, MN USA 55337
+Manager: 
+Nichole, Nelson
+Beneficiary:
+Jane, Williamson
+[parrt@comcast.net]
+206 Sheffield St
+Banning, CA USA 92220
+
+
+Assets
+Code                 Asset                                    Return Rate          Risk                 Annual Return         Value               
+DFA008               FilmDum                                  4.90                 -0.25                $294.74               $6015.00             
+                                                              --------------------------------------------------------------------------
+                                                              Totals               -0.2500              $294.74               $6015.00             
+
+
